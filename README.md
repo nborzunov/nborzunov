@@ -1,23 +1,24 @@
-### Hi there, I`m Nikolai 👋
+# Hi, I'm Nikolai 👋
 
-#### 📝 Bio:
+I'm a **Senior Frontend Developer** based in Slovenia, focused on building web applications with TypeScript, React, Angular and Svelte.
 
-I'm a **Senior Frontend Developer** located in Slovenia with over 4 years of experience in building high-performance web applications. Proficient with **TypeScript** and **Node.js**, with extensive knowledge in **React**, **Angular**, and **Svelte**. 
-**Currently, I am open to all suggestions.**
+I enjoy working across the application stack — from product interfaces and client-side state to API design, domain logic, databases and testing. I'm open to frontend and full-stack opportunities.
 
-#### What I am currently mastering:
-- I'm improving my knowledge of backend development with Nest.js and PostgreSQL.
+## Selected projects
 
-#### Main Skills:
-- Frontend: React, Angular, Svelte, and JavaScript (TypeScript)
-- Backend: Node.js
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [Quietfeed](https://github.com/nborzunov/quietfeed-platform) | A mindful reader for RSS feeds, YouTube channels and podcasts | SvelteKit, Fastify, PostgreSQL, Redis, BullMQ |
+| [Spendwise](https://github.com/nborzunov/spendwise) | Personal finance tracker with a shared ledger across web and Telegram | Svelte, Deno, PostgreSQL |
+| [Weekfold](https://github.com/nborzunov/weekfold) | Local-first weekly planner with recurring tasks and synchronization | Svelte, TypeScript, Deno, PostgreSQL |
+| Slovely | AI-powered Slovenian language tutor with a [web app](https://github.com/nborzunov/slovely-web), [REST API](https://github.com/nborzunov/slovely-rest), [Telegram bot](https://github.com/nborzunov/slovely-telegram) and [admin dashboard](https://github.com/nborzunov/slovely-admin) | React, TypeScript, Fastify, PostgreSQL |
 
-#### Additional skills:
-- **Frontend:** Redux, Zustand, Recoil, React-query, Next.js, Ngrx, Rx.js, Apollo
-- **Backend:** Rust, Python, Nest.js
-- **Database:** PostgreSQL, MongoDB
-- **API:** REST, GraphQL, Swagger
-- **Misc:** Docker, CI/CD
+## Technical focus
 
-#### How to reach me:
-  - email: *n.borzunov36@gmail.com*
+- **Frontend:** TypeScript, React, Angular, Svelte, state management, responsive UI
+- **Backend:** Node.js, Deno, REST APIs, PostgreSQL
+- **Engineering:** domain modeling, automated testing, Docker, CI/CD
+
+## Contact
+
+[n.borzunov36@gmail.com](mailto:n.borzunov36@gmail.com)
